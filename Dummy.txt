@@ -1,0 +1,57 @@
+09-12-2026 ( Problems Completion List )
+--------------------------------------------------
+// LC167 - Two Sum II
+// LC53 MaxSum SubArray ( Kadane's Algorithm )
+// GFG. Minimum Sum Subarray ( Reverse Kadane's Algorithm)
+// GFG. Valid Anagrama
+
+
+
+
+10-12-2026 ( Problems Completion List )
+--------------------------------------------------
+// GFG. Range Queries   -  ( Prefix Sum )
+// LC724 Find Pivot Index
+// LC238 Product Except self   -  ( Prefix Multiplication )
+// LC283. Move Zeroes   -  ( Two Pointer Same Direction )
+// LC 26 Remove Duplicates from Sorted Array   -  ( Two Pointer Same Direction)
+// LC15 3Sum   -  ( 3 Pointer Approach )
+// LC11 Container with Most water
+
+// LC169 Majority Element I   -  ( Hashing ) ( Majority Voting ) Techniques
+
+
+
+
+
+
+11-12-2026 ( Problems Completion List )
+--------------------------------------------------
+// LC229. Majority Element II  -  ( Hashing + Majority Voting ) Technique
+// LC1 Two Sum  -  ( Hashing )
+// LC643 Maximum Average Subarray I  -   ( Sliding Window ) Technique
+// LC3 Longest Sub String without repeating characters  -  ( Sliding Window + Char Hashing ) 
+// LC209 Min size Sub Array  -  ( Sliding Window)
+// LC49 Group Anagrams  -  ( Hashing + Sorting )
+// LC128 Longest Consecutive Sequence  -  ( Set )
+
+
+
+
+
+
+12-12-2026 ( Problems Completion List )
+--------------------------------------------------
+// LC560 Sub Array Sum Equals K  -  ( Hashing + Math + counting )
+
+// Bubble Sort  -  ( Sorting )
+// Selection Sort  -  ( Sorting ) 
+// Insertion Sort  -  ( Sorting ) 
+
+// LC704 Binary Search  -  ( Searching )
+// LC33 Search in Rotated Array  -  ( Modified Binary Search )
+// LC162 Find Peak Element  -  ( Modified Binary Search + Math )
+// GFG. Floor and Ceil  -  ( Binary Search )
+// Ceil of An Array  -  ( Binary Search ) 
+
+// LC74 Search in Matrix  -  ( Binary Search on Matrix )
