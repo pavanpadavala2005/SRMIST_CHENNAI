@@ -55,3 +55,16 @@
 // Ceil of An Array  -  ( Binary Search ) 
 
 // LC74 Search in Matrix  -  ( Binary Search on Matrix )
+
+
+
+14-12-2026 ( Problems Completion List )
+--------------------------------------------------
+// LC48 Rotate Image  -  ( Transpose + Reverse )
+// LC54 Spiral Matrix  -  ( Math )
+
+// Print Linked List
+// Deletion at End of Linked List
+// Linked List Delete at Position
+// 876. Middle of the Linked List  -  (Slow and Fast Pointers ) ( Two Pointers )
+// LC141 – Linked List Cycle  -  (Slow and Fast Pointers ) ( Two Pointers )
