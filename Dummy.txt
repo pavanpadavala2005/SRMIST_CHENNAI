@@ -75,3 +75,12 @@
 
 15-12-2026 ( Problems Completion List )
 --------------------------------------------------
+LC160 Intersection of Two Linked Lists  -  ( Joining Lists + Math)
+LC206 Reverse Linked List  -  ( Pointer Manipulation )
+
+Quick Sort  -  ( Recursion +s Divide and Conquer ) 
+Merge Sort  -  ( Recursion +s Divide and Conquer )
+
+LC20 – Valid Parentheses  -  ( Stack )
+LC496 – Next Greater Element I  -  ( Monotonic Stack )
+LC155 – Min Stack  -  ( Math + Logic )
