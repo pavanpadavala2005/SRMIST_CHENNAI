@@ -84,3 +84,17 @@ Merge Sort  -  ( Recursion +s Divide and Conquer )
 LC20 – Valid Parentheses  -  ( Stack )
 LC496 – Next Greater Element I  -  ( Monotonic Stack )
 LC155 – Min Stack  -  ( Math + Logic )
+
+
+
+16-12-2026 ( Problems Completion List )
+--------------------------------------------------
+LC56 Merge Intervals  -  (Sorting + Greedy)
+
+LC21 Merge Two Sorted Lists  -  (Two Pointers)
+
+LC739 Daily Temperatures  -  (Monotonic Stack)
+LC239 Sliding Window Maximum  -  (Monotonic Queue)
+
+LC78 Subsets  -  (Recursion + Pick and Not Pick)
+LC46 Permutations  -  (Recursion + Pick and Not Pick)
