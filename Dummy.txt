@@ -98,3 +98,19 @@ LC239 Sliding Window Maximum  -  (Monotonic Queue)
 
 LC78 Subsets  -  (Recursion + Pick and Not Pick)
 LC46 Permutations  -  (Recursion + Pick and Not Pick)
+
+
+
+17-12-2026
+--------------------------------------------------
+// LC79 Word Search  -  (Recursion + Backtracking)
+// LC39 Combination Sum  -  (Recursion + Pick and Not Pick)
+// LC51 N-Queens
+
+// LC144 Binary Tree Preorder Traversal  -  (Recursion + DFS)
+//  LC94 Binary Tree Inorder Traversal  -  (Recursion + DFS)
+// LC145 Binary Tree Postorder Traversal  -  (Recursion + DFS)
+// LC102  Binary Tree Level Order Traversal  -  (Queue + BFS)
+// LC104 Maximum Depth of Binary Tree  -  (DFS + Math)
+// GFG Sum Bst  -  (DFS + Math)
+// LC98  Validate Binary Search Tree  -  (DFS + Range validation)
