@@ -114,3 +114,16 @@ LC46 Permutations  -  (Recursion + Pick and Not Pick)
 // LC104 Maximum Depth of Binary Tree  -  (DFS + Math)
 // GFG Sum Bst  -  (DFS + Math)
 // LC98  Validate Binary Search Tree  -  (DFS + Range validation)
+
+
+
+18-12-2026
+--------------------------------------------------
+LC236  Lowest Common Ancestor of a Binary Tree  -  (DFS)
+LC215 Kth Largest Element in an Array ( Min Heap )
+LC347 Top K Freq Elements (Min Heap)
+
+BFS in Graph  -  (Queue)
+DFS in Graph  -  (Stack)
+LC1971 Find if Path Exists in Graph  -  (BFS + Iterative)
+LC200 Number of Islands  -  (MultiStage BFS)
