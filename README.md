@@ -33,12 +33,12 @@ The program focused on problem-solving, live coding, hands-on assignments, and L
 
 ### Tree Notes
 
-| Link                                             | Link                               |
-| ------------------------------------------------ | ---------------------------------- |
-| 1. [001_Full_Binary_Tree](URL)                   | 2. [002_Complete_Binary_Tree](URL) |
-| 3. [003_Perfect_And_Degenerate_Binary_Tree](URL) | 4. [DFS_InOrder_Traversal](URL)    |
-| 5. [DFS_postOrder_Traversal](URL)                | 6. [DFS_PreOrder_Traversal](URL)   |
-| 7. [Inroduction_To_Binary_Tree](URL)             | 8. [Introduction_To_Trees](URL)    |
+| Link                                                                                                                                                                                                                                                | Link                                                                                                                                                                                                                    |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. [001_Full_Binary_Tree](https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/001_Full_Binary_Tree.excalidraw)                                     | 2. [002_Complete_Binary_Tree](https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/002_Complete_Binary_Tree.excalidraw) |
+| 3. [003_Perfect_And_Degenerate_Binary_Tree](https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/003_Perfect_And_Degenerate_Binary_Tree.excalidraw) | 4. [DFS_InOrder_Traversal](https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/DFS_InOrder_Traversal.excalidraw)       |
+| 5. [DFS_postOrder_Traversal](https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/DFS_postOrder_Traversal.excalidraw)                               | 6. [DFS_PreOrder_Traversal](https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/DFS_PreOrder_Traversal.excalidraw)     |
+| 7. [Inroduction_To_Binary_Tree](https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/Inroduction_To_Binary_Tree.excalidraw)                         | 8. [Introduction_To_Trees](https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/Introduction_To_Trees.excalidraw)       |
 
 ### Daily Notes
 

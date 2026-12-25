@@ -1,0 +1,39 @@
+## Graph Notes
+
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Graphs/Graph_Introduction.excalidraw
+
+
+
+## Tree Notes
+
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/001_Full_Binary_Tree.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/002_Complete_Binary_Tree.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/003_Perfect_And_Degenerate_Binary_Tree.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/DFS_InOrder_Traversal.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/DFS_postOrder_Traversal.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/DFS_PreOrder_Traversal.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/Inroduction_To_Binary_Tree.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Tree_Notes/Introduction_To_Trees.excalidraw
+
+
+
+## Daily Notes
+
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec09FNAN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec10AN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec10FN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec11AN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec11FN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec12AN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec12FN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec14AN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec14FN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec15AN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec15FN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec16AN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec16FN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec17AN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec17FN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec18AN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec18FN.excalidraw
+https://pavanpadavala2005.github.io/Excalidraw-Viewer/?file=https://raw.githubusercontent.com/pavanpadavala2005/SRMIST_CHENNAI/main/Notes/Dec19FNAN.excalidraw
