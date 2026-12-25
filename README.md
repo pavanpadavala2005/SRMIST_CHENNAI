@@ -23,35 +23,6 @@ The program focused on problem-solving, live coding, hands-on assignments, and L
 
 ---
 
-## 📂 Repository Structure
-
-```text
-SRMIST-Placement-Training/
-│
-├── Notes/
-│   ├── Graphs/
-│   └── Tree_Notes/
-│
-├── Daily Notebooks/
-│   ├── Dec09FNAN.ipynb
-│   ├── Dec10FNAN.ipynb
-│   ├── Dec11FNAN.ipynb
-│   ├── Dec12FNAN.ipynb
-│   ├── Dec14FNAN.ipynb
-│   ├── Dec15FNAN.ipynb
-│   ├── Dec16FNAN.ipynb
-│   ├── Dec17FNAN.ipynb
-│   ├── Dec18FNAN.ipynb
-│   └── Dec19FNAN.ipynb
-│
-├── DailyProgress.md
-├── Syllabus.png
-├── README.md
-└── .gitattributes
-```
-
----
-
 ## 📝 Excalidraw Notes
 
 Explore the handwritten diagrams and visual explanations created during the training.
@@ -83,6 +54,33 @@ Explore the handwritten diagrams and visual explanations created during the trai
 
 ---
 
-**Pavan Kumar Padavala**
+## 📂 Repository Structure
 
-_Building strong programming foundations and developing problem-solving skills through practical learning._ 🚀
+```text
+SRMIST-Placement-Training/
+│
+├── Notes/
+│   ├── Graphs/
+│   └── Tree_Notes/
+│
+├── Daily Notebooks/
+│   ├── Dec09FNAN.ipynb
+│   ├── Dec10FNAN.ipynb
+│   ├── Dec11FNAN.ipynb
+│   ├── Dec12FNAN.ipynb
+│   ├── Dec14FNAN.ipynb
+│   ├── Dec15FNAN.ipynb
+│   ├── Dec16FNAN.ipynb
+│   ├── Dec17FNAN.ipynb
+│   ├── Dec18FNAN.ipynb
+│   └── Dec19FNAN.ipynb
+│
+├── DailyProgress.md
+├── Syllabus.png
+├── README.md
+└── .gitattributes
+```
+
+---
+
+**Pavan Kumar Padavala**
